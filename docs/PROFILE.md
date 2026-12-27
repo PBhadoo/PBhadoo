@@ -11,6 +11,10 @@
 - Rust, Kotlin and PHP (languages used by the public repos).
 - Six featured project cards.
 
+## Richer page (27 Dec 2026, owner's request)
+- Tech Arsenal widened (languages, AI tools, web, mobile, cloud, databases, tools). Remove any badge that should not be there.
+- Added "What I Build", "Live Sites", repo numbers and a language bar (both redrawn daily).
+
 ## How it stays fresh
 `.github/workflows/profile.yml` runs daily (and on demand from the Actions tab).
 If the GitHub API fails, nothing is overwritten and the last images stay.
