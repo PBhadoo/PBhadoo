@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="130" viewBox="0 0 400 130" role="img" aria-label="QDM-Android: QDM download manager for Android">
+<rect x="0.5" y="0.5" width="399" height="129" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="20" y="34" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#00d9ff">QDM-Android</text>
+<text x="20" y="60" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">QDM download manager for Android</text>
+<circle cx="26" cy="108" r="6" fill="#A97BFF"/><text x="38" y="112" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Kotlin</text>
+<text x="200" y="112" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#ffd700">&#9733; 16</text>
+<text x="270" y="112" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">6 forks</text>
+</svg>

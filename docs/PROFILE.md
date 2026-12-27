@@ -1,0 +1,19 @@
+# Profile README notes
+
+## Fixed on 27 Dec 2026
+- Contribution graph was broken (github-readme-activity-graph.vercel.app did not load).
+- Rapidleech project card was broken (gh-card.dev did not load).
+- Both are now drawn by `scripts/generate.py` into `assets/`, with no third-party service.
+- Removed a second row of repo/follower/star badges that repeated the top row.
+- Typing banner repeated the name shown in the header image; it now rotates short lines.
+
+## Added
+- Rust, Kotlin and PHP (languages used by the public repos).
+- Six featured project cards.
+
+## How it stays fresh
+`.github/workflows/profile.yml` runs daily (and on demand from the Actions tab).
+If the GitHub API fails, nothing is overwritten and the last images stay.
+
+## Changing the featured projects
+Edit `FEATURED` in `scripts/generate.py`, and the matching `<img>` lines in `README.md`.

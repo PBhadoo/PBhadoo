@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing SVG Banner -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=32&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=800&height=100&lines=Hey+I'm+Parveen+Bhadoo+%F0%9F%91%8B;I+build+things+that+actually+work.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=50&lines=Hey+there+%F0%9F%91%8B;I+build+things+that+actually+work.;If+it+can+be+automated%2C+it+will+be.)](https://git.io/typing-svg)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Parveen+Bhadoo&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Code.%20Ship.%20Repeat.&descSize=20&descAlignY=55" width="100%"/>
 
@@ -28,7 +28,7 @@ class PBhadoo:
     location    = "🌏 Earth"
     status      = "⚡ Always building something"
 
-    languages   = ["Python", "JavaScript", "TypeScript", "Bash", "Go"]
+    languages   = ["Python", "JavaScript", "TypeScript", "Rust", "Kotlin", "PHP", "Bash", "Go"]
     interests   = ["Automation", "Open Source", "DevOps", "AI/ML", "Bots"]
 
     currently   = "Shipping code that matters 🚀"
@@ -49,6 +49,9 @@ class PBhadoo:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -83,17 +86,6 @@ class PBhadoo:
 
 <div align="center">
 
-![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPBhadoo&query=%24.public_repos&style=for-the-badge&logo=github&label=Public%20Repos&color=00d9ff&labelColor=0d1117)
-![Followers](https://img.shields.io/github/followers/PBhadoo?style=for-the-badge&logo=github&label=Followers&color=00d9ff&labelColor=0d1117)
-![Stars](https://img.shields.io/github/stars/PBhadoo?style=for-the-badge&logo=github&label=Stars&color=ffd700&labelColor=0d1117)
-![Gists](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPBhadoo&query=%24.public_gists&style=for-the-badge&logo=github&label=Gists&color=00d9ff&labelColor=0d1117)
-
-</div>
-
-<br/>
-
-<div align="center">
-
 [![GitHub Streak](https://streak-stats.demolab.com/?user=PBhadoo&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=ffd700&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d9ff&sideLabels=00d9ff&dates=888888)](https://git.io/streak-stats)
 
 </div>
@@ -104,7 +96,7 @@ class PBhadoo:
 
 <div align="center">
 
-[![PBhadoo's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=PBhadoo&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffd700)](https://github.com/ashutosh00710/github-readme-activity-graph)
+![Daily contributions, last 31 days](assets/activity.svg)
 
 </div>
 
@@ -114,7 +106,12 @@ class PBhadoo:
 
 <div align="center">
 
-[![Rapidleech](https://gh-card.dev/repos/PBhadoo/Rapidleech.svg?fullname=1)](https://github.com/PBhadoo/Rapidleech)
+<a href="https://github.com/PBhadoo/Rapidleech"><img src="assets/card-Rapidleech.svg" width="49%" alt="Rapidleech"/></a>
+<a href="https://github.com/PBhadoo/QDM"><img src="assets/card-QDM.svg" width="49%" alt="QDM"/></a>
+<a href="https://github.com/PBhadoo/WASSaver-Android"><img src="assets/card-WASSaver-Android.svg" width="49%" alt="WASSaver-Android"/></a>
+<a href="https://github.com/PBhadoo/punjab.pages.dev"><img src="assets/card-punjab.pages.dev.svg" width="49%" alt="punjab.pages.dev"/></a>
+<a href="https://github.com/PBhadoo/QDM-Android"><img src="assets/card-QDM-Android.svg" width="49%" alt="QDM-Android"/></a>
+<a href="https://github.com/PBhadoo/indiareview.pages.dev"><img src="assets/card-indiareview.pages.dev.svg" width="49%" alt="indiareview.pages.dev"/></a>
 
 </div>
 

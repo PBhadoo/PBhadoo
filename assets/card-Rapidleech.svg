@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="130" viewBox="0 0 400 130" role="img" aria-label="Rapidleech: The most up to date Rapidleech fork">
+<rect x="0.5" y="0.5" width="399" height="129" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="20" y="34" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#00d9ff">Rapidleech</text>
+<text x="20" y="60" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">The most up to date Rapidleech fork</text>
+<circle cx="26" cy="108" r="6" fill="#4F5D95"/><text x="38" y="112" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">PHP</text>
+<text x="200" y="112" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#ffd700">&#9733; 289</text>
+<text x="270" y="112" font-family="'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">81 forks</text>
+</svg>
