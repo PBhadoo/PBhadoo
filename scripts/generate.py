@@ -13,6 +13,9 @@ import urllib.request
 from xml.sax.saxutils import escape
 
 USER = "PBhadoo"
+# Fixed on purpose: counted 27 Dec 2026 (own account plus organizations).
+# The Action's token cannot see private repos. Only the count is published.
+PRIVATE_REPOS = 257
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
 BG, BORDER, TITLE, TEXT, MUTED, GOLD = "#0d1117", "#30363d", "#00d9ff", "#c9d1d9", "#8b949e", "#ffd700"
 FONT = "font-family=\"'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif\""
@@ -118,6 +121,7 @@ def summarise(repos):
         if r["language"]:
             counts[r["language"]] = counts.get(r["language"], 0) + 1
     stats = [("Own public repos", len(repos)),
+             ("Private repos (with orgs)", PRIVATE_REPOS),
              ("Stars earned", sum(r["stargazers_count"] for r in repos)),
              ("Forks by others", sum(r["forks_count"] for r in repos))]
     return stats, counts
