@@ -45,8 +45,8 @@ class PBhadoo:
 
 | | |
 |---|---|
-| ⬇️ **Download tools** | Rapidleech fork, QDM for desktop and Android |
-| 📱 **Android apps** | WASSaver status saver, QDM-Android |
+| ⬇️ **Download tools** | Rapidleech fork, the most up to date one |
+| 📱 **Android apps** | WASSaver status saver |
 | 🤖 **Bots & automation** | Telegram bots, Cloudflare Workers, scheduled jobs |
 | 🔎 **Web tools** | Browser-based forensic, PDF and Punjabi language tools |
 | 🅰️ **Punjabi computing** | Gurmukhi typing, fonts and font conversion |
@@ -225,10 +225,8 @@ class PBhadoo:
 <div align="center">
 
 <a href="https://github.com/PBhadoo/Rapidleech"><img src="assets/card-Rapidleech.svg" width="49%" alt="Rapidleech"/></a>
-<a href="https://github.com/PBhadoo/QDM"><img src="assets/card-QDM.svg" width="49%" alt="QDM"/></a>
 <a href="https://github.com/PBhadoo/WASSaver-Android"><img src="assets/card-WASSaver-Android.svg" width="49%" alt="WASSaver-Android"/></a>
 <a href="https://github.com/PBhadoo/punjab.pages.dev"><img src="assets/card-punjab.pages.dev.svg" width="49%" alt="punjab.pages.dev"/></a>
-<a href="https://github.com/PBhadoo/QDM-Android"><img src="assets/card-QDM-Android.svg" width="49%" alt="QDM-Android"/></a>
 <a href="https://github.com/PBhadoo/indiareview.pages.dev"><img src="assets/card-indiareview.pages.dev.svg" width="49%" alt="indiareview.pages.dev"/></a>
 
 </div>

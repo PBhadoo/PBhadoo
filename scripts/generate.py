@@ -22,10 +22,8 @@ LANG_COLORS = {"PHP": "#4F5D95", "Rust": "#dea584", "Kotlin": "#A97BFF", "HTML":
 # repo name -> short description shown on its card (edit this list to change the cards)
 FEATURED = {
     "Rapidleech": "The most up to date Rapidleech fork",
-    "QDM": "Open-source download manager for Windows, macOS and Linux",
     "WASSaver-Android": "Android app to view, save and manage WhatsApp statuses",
     "punjab.pages.dev": "20+ browser-based forensic, PDF and Punjabi language tools",
-    "QDM-Android": "QDM download manager for Android",
     "indiareview.pages.dev": "Who governed, for how long, and what the record shows",
 }
 
