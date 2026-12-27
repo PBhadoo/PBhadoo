@@ -21,3 +21,6 @@ If the GitHub API fails, nothing is overwritten and the last images stay.
 
 ## Changing the featured projects
 Edit `FEATURED` in `scripts/generate.py`, and the matching `<img>` lines in `README.md`.
+
+## Hidden projects
+QDM and QDM-Android are kept off this page at the owner's request (27 Dec 2026). Do not add them back.
