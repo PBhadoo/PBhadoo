@@ -27,3 +27,6 @@ QDM and QDM-Android are kept off this page at the owner's request (27 Dec 2026).
 
 ## Header animation
 `assets/hero.svg` is a hand-generated animated SVG (stars, neon floor, typed lines, orbiting tech). It replaced the two third-party header banners.
+
+## Private repo count
+The "Private repos (with orgs)" figure is the fixed `PRIVATE_REPOS` value in `scripts/generate.py` (257, counted 27 Dec 2026 across the owner's account and organizations). Update it by hand. Only the number goes on the page, never repository names.

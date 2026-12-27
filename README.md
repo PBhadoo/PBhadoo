@@ -198,7 +198,7 @@ class PBhadoo:
 
 <div align="center">
 
-<img src="assets/numbers.svg" width="100%" alt="Public repository numbers"/>
+<img src="assets/numbers.svg" width="100%" alt="Repository numbers"/>
 <img src="assets/languages.svg" width="100%" alt="Languages across public repositories"/>
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=PBhadoo&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=ffd700&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=00d9ff&sideLabels=00d9ff&dates=888888)](https://git.io/streak-stats)
