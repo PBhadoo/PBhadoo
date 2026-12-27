@@ -24,3 +24,6 @@ Edit `FEATURED` in `scripts/generate.py`, and the matching `<img>` lines in `REA
 
 ## Hidden projects
 QDM and QDM-Android are kept off this page at the owner's request (27 Dec 2026). Do not add them back.
+
+## Header animation
+`assets/hero.svg` is a hand-generated animated SVG (stars, neon floor, typed lines, orbiting tech). It replaced the two third-party header banners.

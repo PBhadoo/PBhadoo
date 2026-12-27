@@ -1,9 +1,6 @@
 <div align="center">
 
-<!-- Typing SVG Banner -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=50&lines=Hey+there+%F0%9F%91%8B;I+build+things+that+actually+work.;If+it+can+be+automated%2C+it+will+be.;Bots%2C+Workers%2C+apps+and+web+tools.;Building+with+Claude+and+Gemini.)](https://git.io/typing-svg)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Parveen+Bhadoo&fontSize=60&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Code.%20Ship.%20Repeat.&descSize=20&descAlignY=55" width="100%"/>
+<img src="assets/hero.svg" width="100%" alt="Parveen Bhadoo. I build things that actually work."/>
 
 </div>
 
