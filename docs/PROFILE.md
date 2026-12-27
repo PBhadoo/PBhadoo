@@ -30,3 +30,6 @@ QDM and QDM-Android are kept off this page at the owner's request (27 Dec 2026).
 
 ## Private repo count
 The "Private repos (with orgs)" figure is the fixed `PRIVATE_REPOS` value in `scripts/generate.py` (257, counted 27 Dec 2026 across the owner's account and organizations). Update it by hand. Only the number goes on the page, never repository names.
+
+## Image clicks and live sites
+Owner's rule (27 Dec 2026): clicking an image must never open the image file. Wrap every new image in a link (to the profile page, or to the project or site it shows). Live Sites lists the owner's public sites; link the site only, never a private repository.
