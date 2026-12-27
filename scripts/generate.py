@@ -17,7 +17,7 @@ OUT = pathlib.Path(__file__).resolve().parent.parent / "assets"
 BG, BORDER, TITLE, TEXT, MUTED, GOLD = "#0d1117", "#30363d", "#00d9ff", "#c9d1d9", "#8b949e", "#ffd700"
 FONT = "font-family=\"'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif\""
 LANG_COLORS = {"PHP": "#4F5D95", "Rust": "#dea584", "Kotlin": "#A97BFF", "HTML": "#e34c26",
-               "JavaScript": "#f1e05a", "Python": "#3572A5", "Astro": "#ff5a03", "TypeScript": "#3178c6"}
+               "JavaScript": "#f1e05a", "Python": "#3572A5", "Astro": "#ff5a03", "TypeScript": "#3178c6", "Java": "#b07219", "Shell": "#89e051", "CSS": "#663399"}
 
 # repo name -> short description shown on its card (edit this list to change the cards)
 FEATURED = {
@@ -83,6 +83,58 @@ def activity(days):
     return svg(w, h, f"Daily contributions, last {len(days)} days", "\n".join(body))
 
 
+def numbers(stats):
+    """stats: list of (label, value)."""
+    w, h = 820, 110
+    step = w / len(stats)
+    body = []
+    for i, (label, value) in enumerate(stats):
+        x = step * i + step / 2
+        body.append(f'<text x="{x:.0f}" y="55" text-anchor="middle" {FONT} font-size="30" font-weight="700" fill="{TITLE}">{value:,}</text>'
+                    f'<text x="{x:.0f}" y="82" text-anchor="middle" {FONT} font-size="13" fill="{MUTED}">{escape(label)}</text>')
+    return svg(w, h, ", ".join(f"{v} {l}" for l, v in stats), "\n".join(body))
+
+
+def languages(counts):
+    """counts: {language: number of repositories}."""
+    top = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[:8]
+    total = sum(n for _, n in top) or 1
+    w, h = 820, 140
+    body = [f'<text x="20" y="32" {FONT} font-size="16" font-weight="700" fill="{TITLE}">Languages across public repositories</text>']
+    x = 20.0
+    for i, (lang, n) in enumerate(top):
+        colour = LANG_COLORS.get(lang, MUTED)
+        width = n / total * (w - 40)
+        body.append(f'<rect x="{x:.1f}" y="50" width="{width:.1f}" height="14" fill="{colour}"/>')
+        x += width
+        lx, ly = 20 + (i % 4) * 200, 96 + (i // 4) * 24
+        body.append(f'<circle cx="{lx + 6}" cy="{ly - 4}" r="6" fill="{colour}"/>'
+                    f'<text x="{lx + 18}" y="{ly}" {FONT} font-size="12" fill="{TEXT}">{escape(lang)} {n / total:.0%}</text>')
+    return svg(w, h, "Languages across public repositories", "\n".join(body))
+
+
+def summarise(repos):
+    """repos: own (non-fork) public repositories as returned by the API."""
+    counts = {}
+    for r in repos:
+        if r["language"]:
+            counts[r["language"]] = counts.get(r["language"], 0) + 1
+    stats = [("Own public repos", len(repos)),
+             ("Stars earned", sum(r["stargazers_count"] for r in repos)),
+             ("Forks by others", sum(r["forks_count"] for r in repos))]
+    return stats, counts
+
+
+def fetch_repos():
+    repos, page = [], 1
+    while True:
+        batch = api(f"users/{USER}/repos?type=owner&per_page=100&page={page}")
+        repos += [r for r in batch if not r["fork"] and not r["private"]]
+        if len(batch) < 100:
+            return repos
+        page += 1
+
+
 def fetch_days(count=31):
     query = ("query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{"
              "weeks{contributionDays{date contributionCount}}}}}}")
@@ -96,10 +148,13 @@ def main():
     # fetch everything first, so a failure leaves all existing files untouched
     repos = {name: api(f"repos/{USER}/{name}") for name in FEATURED}
     days = fetch_days()
+    stats, counts = summarise(fetch_repos())
     OUT.mkdir(exist_ok=True)
     for name, desc in FEATURED.items():
         r = repos[name]
         (OUT / f"card-{name}.svg").write_text(card(name, desc, r["language"], r["stargazers_count"], r["forks_count"]))
+    (OUT / "numbers.svg").write_text(numbers(stats))
+    (OUT / "languages.svg").write_text(languages(counts))
     (OUT / "activity.svg").write_text(activity(days))
 
 
